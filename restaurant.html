@@ -1,0 +1,4433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Velvet Table - Luxurious Fine Dining Experience">
+    <meta name="keywords" content="restaurant, fine dining, gourmet, reservations, food, luxury">
+    <meta name="theme-color" content="#FF6F91">
+    <title>The Velvet Table | Luxurious Fine Dining</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* ==================== CSS VARIABLES ==================== */
+        :root {
+            /* Primary Colors - Velvet Blush Palette */
+            --velvet-blush: #FF6F91;
+            --velvet-blush-deep: #E8607F;
+            --peach-coral: #FF9A76;
+            --peach-coral-light: #FFB3A7;
+            --cream-light: #FFF1E6;
+            --cream-soft: #FFFAF7;
+            
+            /* Legacy Support - Mapped to New System */
+            --velvet-wine: #FF6F91;
+            --velvet-deep: #E8607F;
+            --soft-rose-clay: #FF9A76;
+            --rose-light: #FFB3A7;
+            --ivory-silk: #FFF1E6;
+            --ivory-light: #FFFAF7;
+            
+            /* Accent Colors - Warm Neutrals */
+            --warm-mocha: #7A6B5A;
+            --pearl-beige: #F5E6D8;
+            --soft-charcoal: #5A5A5A;
+            
+            /* Interactive Accent Colors */
+            --blush-glow: #FF6F91;
+            --coral-glow: #FF9A76;
+            --blush-soft: #FFB3A7;
+            
+            /* Gradients - Blush System */
+            --gradient-primary: linear-gradient(135deg, #FF6F91, #FF9A76);
+            --gradient-hover: linear-gradient(135deg, #FF9A76, #FFB3A7);
+            --gradient-cta: linear-gradient(135deg, #FF6F91, #FF9A76);
+            --gradient-hero: linear-gradient(135deg, #FF6F91 0%, #FF9A76 50%, #FFB3A7 100%);
+            --gradient-section: linear-gradient(180deg, var(--pearl-beige) 0%, var(--cream-light) 100%);
+            --gradient-footer: linear-gradient(135deg, #FF6F91 0%, #E8607F 100%);
+            --gradient-velvet: linear-gradient(135deg, #FF6F91, #FF9A76, #FFB3A7);
+            
+            /* Shadows - Blush Glow */
+            --shadow-soft: 0 4px 20px rgba(255, 111, 145, 0.12);
+            --shadow-medium: 0 8px 30px rgba(255, 111, 145, 0.18);
+            --shadow-strong: 0 12px 40px rgba(255, 111, 145, 0.25);
+            --shadow-glow: 0 0 30px rgba(255, 111, 145, 0.4);
+            --shadow-gold: 0 8px 25px rgba(255, 154, 118, 0.35);
+            --shadow-blush: 0 8px 32px rgba(255, 111, 145, 0.3);
+            --shadow-velvet: 0 8px 32px rgba(255, 111, 145, 0.25);
+            
+            /* Transitions - Smooth Fabric-like */
+            --transition-fast: 0.3s ease-in-out;
+            --transition-medium: 0.5s ease-in-out;
+            --transition-slow: 0.8s ease-in-out;
+            --transition-velvet: 0.6s ease-in-out;
+            --transition-fabric: 0.7s cubic-bezier(0.25, 0.1, 0.25, 1);
+            
+            /* Border Radius - Pill & Rounded */
+            --radius-small: 8px;
+            --radius-medium: 16px;
+            --radius-large: 24px;
+            --radius-pill: 50px;
+            --radius-full: 50%;
+        }
+
+        /* ==================== RESET & BASE ==================== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--ivory-silk);
+            color: var(--warm-mocha);
+            line-height: 1.7;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Velvet Texture Overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.02;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--velvet-wine);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            outline: none;
+        }
+
+        input, textarea, select {
+            font-family: inherit;
+            outline: none;
+            border: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ==================== LOADING SCREEN ==================== */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-velvet);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+        }
+
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loading-logo {
+            font-size: 3rem;
+            color: var(--ivory-silk);
+            margin-bottom: 30px;
+            animation: velvetPulse 2.5s ease-in-out infinite;
+            letter-spacing: 3px;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .loading-logo .velvet-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .loading-logo .table-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            color: var(--peach-coral);
+        }
+
+        @keyframes velvetPulse {
+            0%, 100% { opacity: 0.8; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.02); }
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.15);
+            border-top-color: var(--peach-coral);
+            border-radius: 50%;
+            animation: spin 1.2s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+
+        /* ==================== FLOATING DECORATIONS ==================== */
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .spice-dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            opacity: 0.25;
+            animation: floatVelvet 10s ease-in-out infinite;
+        }
+
+        .spice-dot:nth-child(1) { background: var(--velvet-blush); top: 10%; left: 5%; animation-delay: 0s; }
+        .spice-dot:nth-child(2) { background: var(--peach-coral); top: 20%; right: 10%; animation-delay: 1s; width: 12px; height: 12px; }
+        .spice-dot:nth-child(3) { background: var(--peach-coral-light); top: 40%; left: 8%; animation-delay: 2s; }
+        .spice-dot:nth-child(4) { background: var(--velvet-blush); top: 60%; right: 5%; animation-delay: 3s; width: 10px; height: 10px; }
+        .spice-dot:nth-child(5) { background: var(--peach-coral); top: 80%; left: 3%; animation-delay: 4s; }
+        .spice-dot:nth-child(6) { background: var(--peach-coral-light); top: 30%; right: 3%; animation-delay: 5s; width: 6px; height: 6px; }
+
+        @keyframes floatVelvet {
+            0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.2; }
+            50% { transform: translateY(-25px) rotate(180deg); opacity: 0.35; }
+        }
+
+        /* ==================== NAVIGATION ==================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            z-index: 1000;
+            transition: var(--transition-velvet);
+            background: rgba(250, 246, 240, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .navbar.scrolled {
+            background: rgba(250, 246, 240, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 15px 0;
+            box-shadow: var(--shadow-velvet);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            letter-spacing: 2px;
+            transition: var(--transition-velvet);
+        }
+
+        .nav-logo .velvet-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            font-style: italic;
+            background: var(--gradient-velvet);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: var(--transition-velvet);
+        }
+
+        .nav-logo .table-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--peach-coral);
+            transition: var(--transition-fabric);
+        }
+
+        .nav-logo:hover .velvet-text {
+            text-shadow: 0 0 20px rgba(255, 111, 145, 0.4);
+        }
+
+        .nav-logo:hover .table-text {
+            color: var(--velvet-blush);
+        }
+
+        .navbar.scrolled .nav-logo .velvet-text {
+            background: var(--gradient-velvet);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-link {
+            position: relative;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--warm-mocha);
+            padding: 5px 0;
+            transition: var(--transition-velvet);
+            letter-spacing: 0.5px;
+        }
+
+        .navbar.scrolled .nav-link {
+            color: var(--warm-mocha);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-cta);
+            transition: var(--transition-velvet);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--velvet-wine);
+        }
+
+        .nav-link.active {
+            color: var(--velvet-wine);
+            font-weight: 600;
+        }
+
+        .nav-cta {
+            background: var(--gradient-primary);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition-fabric);
+            box-shadow: 0 6px 20px rgba(255, 111, 145, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-cta::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transform: translateX(-100%);
+            transition: 0.8s ease;
+        }
+
+        .nav-cta:hover::before {
+            transform: translateX(100%);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 111, 145, 0.45);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            padding: 5px;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--velvet-wine);
+            transition: var(--transition-velvet);
+        }
+
+        .navbar.scrolled .nav-toggle span {
+            background: var(--warm-mocha);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 400px;
+            height: 100vh;
+            background: var(--ivory-silk);
+            padding: 100px 40px;
+            transition: var(--transition-velvet);
+            z-index: 999;
+            box-shadow: var(--shadow-velvet);
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-menu .nav-link {
+            display: block;
+            color: var(--warm-mocha);
+            font-size: 1.3rem;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 111, 145, 0.1);
+        }
+
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 111, 145, 0.3);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-fabric);
+            z-index: 998;
+        }
+
+        .mobile-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Soft velvet overlay for text visibility */
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                135deg,
+                rgba(255, 111, 145, 0.08) 0%,
+                rgba(255, 154, 118, 0.06) 50%,
+                rgba(255, 241, 230, 0.15) 100%
+            );
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Floating Spice Dots Decoration */
+        .hero-dots {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .dot {
+            position: absolute;
+            border-radius: 50%;
+            animation: floatDot 8s ease-in-out infinite;
+        }
+
+        .dot-1 {
+            width: 12px;
+            height: 12px;
+            background: rgba(255, 111, 145, 0.35);
+            top: 20%;
+            left: 15%;
+            animation-delay: 0s;
+        }
+
+        .dot-2 {
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 154, 118, 0.3);
+            top: 35%;
+            right: 20%;
+            animation-delay: 1s;
+        }
+
+        .dot-3 {
+            width: 16px;
+            height: 16px;
+            background: rgba(255, 179, 167, 0.35);
+            bottom: 30%;
+            left: 10%;
+            animation-delay: 2s;
+        }
+
+        .dot-4 {
+            width: 10px;
+            height: 10px;
+            background: rgba(255, 111, 145, 0.3);
+            top: 25%;
+            right: 12%;
+            animation-delay: 1.5s;
+        }
+
+        .dot-5 {
+            width: 6px;
+            height: 6px;
+            background: rgba(255, 154, 118, 0.25);
+            bottom: 40%;
+            right: 25%;
+            animation-delay: 3s;
+        }
+
+        .dot-6 {
+            width: 14px;
+            height: 14px;
+            background: rgba(255, 179, 167, 0.3);
+            top: 60%;
+            left: 20%;
+            animation-delay: 2.5s;
+        }
+
+        @keyframes floatDot {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.5;
+            }
+            50% {
+                transform: translateY(-20px) rotate(180deg);
+                opacity: 0.8;
+            }
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            z-index: -2;
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 45%;
+            background: linear-gradient(180deg, transparent 0%, rgba(250, 246, 240, 0.8) 60%, rgba(250, 246, 240, 1) 100%);
+            animation: none;
+        }
+
+        @keyframes heroFlow {
+            0%, 100% { transform: translate(0, 0); }
+            25% { transform: translate(-5%, -5%); }
+            50% { transform: translate(-10%, 0); }
+            75% { transform: translate(-5%, 5%); }
+        }
+
+        .hero-slider {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.92;
+            filter: brightness(0.95) saturate(1.05) sepia(0.08);
+            animation: heroZoom 25s ease-in-out infinite alternate;
+        }
+
+        @keyframes heroZoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.06); }
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--soft-charcoal);
+            padding: 55px 65px;
+            z-index: 2;
+            /* Velvet Glassmorphism card */
+            background: rgba(255, 241, 230, 0.9);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 28px;
+            box-shadow: 0 24px 48px rgba(255, 111, 145, 0.15);
+            max-width: 740px;
+            border: 1px solid rgba(255, 111, 145, 0.15);
+            /* Floating animation */
+            transition: transform 0.6s ease-in-out, box-shadow 0.6s ease-in-out;
+            animation: fadeUpCard 1.2s ease forwards;
+            position: relative;
+        }
+
+        .hero-content:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 35px 70px rgba(255, 111, 145, 0.25);
+        }
+
+        @keyframes fadeUpCard {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            font-weight: 400;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--soft-rose-clay);
+            margin-bottom: 15px;
+            opacity: 0;
+            animation: fadeInUp 1.2s ease forwards;
+            animation-delay: 0.3s;
+            line-height: 1.7;
+        }
+
+        .hero-title {
+            font-size: clamp(2.8rem, 7vw, 3.8rem);
+            font-weight: 600;
+            margin-bottom: 25px;
+            opacity: 0;
+            animation: fadeInUp 1.2s ease forwards;
+            animation-delay: 0.5s;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hero-title .velvet-word {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 600;
+            background: var(--gradient-velvet);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: var(--transition-velvet);
+            display: inline-block;
+            position: relative;
+        }
+
+        .hero-title .table-word {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            color: var(--peach-coral);
+            transition: var(--transition-fabric);
+            display: inline-block;
+            position: relative;
+        }
+
+        /* Stitched underline */
+        .hero-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -12px;
+            transform: translateX(-50%);
+            width: 180px;
+            height: 2px;
+            background: repeating-linear-gradient(
+                90deg,
+                var(--velvet-blush) 0px,
+                var(--velvet-blush) 8px,
+                transparent 8px,
+                transparent 14px
+            );
+            opacity: 0.7;
+        }
+
+        .hero-title .velvet-word:hover {
+            text-shadow: 0 0 25px rgba(255, 111, 145, 0.5);
+        }
+
+        .hero-title .table-word:hover {
+            color: var(--velvet-blush);
+        }
+
+        .hero-description {
+            font-size: 1.05rem;
+            max-width: 520px;
+            margin: 30px auto 40px;
+            color: var(--warm-mocha);
+            opacity: 0;
+            animation: fadeInUp 1.2s ease forwards;
+            animation-delay: 0.7s;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInUp 1.2s ease forwards;
+            animation-delay: 0.9s;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 32px;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition-fabric);
+            cursor: pointer;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: #fff;
+            box-shadow: 0 8px 24px rgba(255, 111, 145, 0.35);
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transform: translateX(-100%);
+            transition: 0.8s ease-in-out;
+        }
+
+        .btn-primary:hover::before {
+            transform: translateX(100%);
+        }
+
+        .btn-primary:hover {
+            background: var(--gradient-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 18px 40px rgba(255, 111, 145, 0.5);
+        }
+
+        .btn-primary:active {
+            transform: translateY(-1px) scale(0.98);
+            box-shadow: 0 4px 12px rgba(255, 111, 145, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--cream-light);
+            color: var(--velvet-blush);
+            border: 2px solid var(--velvet-blush);
+            box-shadow: 0 4px 16px rgba(255, 111, 145, 0.15);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gradient-primary);
+            color: #fff;
+            border-color: transparent;
+            transform: translateY(-3px);
+            box-shadow: 0 16px 32px rgba(255, 111, 145, 0.4);
+        }
+
+        .btn-secondary:active {
+            transform: translateY(-1px) scale(0.98);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--velvet-blush);
+            animation: bounce 2.5s ease-in-out infinite;
+            opacity: 0.7;
+            transition: var(--transition-fabric);
+        }
+
+        .hero-scroll:hover {
+            opacity: 1;
+            color: var(--peach-coral);
+        }
+
+        .hero-scroll i {
+            font-size: 2rem;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(12px); }
+        }
+
+        /* Curved Section Divider */
+        .curve-divider {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .curve-divider svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 100px;
+        }
+
+        .curve-divider .shape-fill {
+            fill: var(--ivory-silk);
+        }
+
+        /* ==================== FEATURES SECTION ==================== */
+        .features {
+            padding: 100px 0;
+            background: var(--ivory-silk);
+            position: relative;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: var(--radius-large);
+            background: var(--pearl-beige);
+            transition: var(--transition-fabric);
+            border: 1px solid rgba(255, 111, 145, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(255, 111, 145, 0.2);
+            border-color: var(--velvet-blush);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #fff;
+            transition: var(--transition-fabric);
+        }
+
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 8px 30px rgba(255, 111, 145, 0.5);
+        }
+
+        .feature-title {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--soft-charcoal);
+        }
+
+        .feature-text {
+            color: var(--warm-mocha);
+            font-size: 0.95rem;
+        }
+
+        /* ==================== SECTION HEADER ==================== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--soft-rose-clay);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--velvet-wine);
+            margin-bottom: 20px;
+        }
+
+        .section-line {
+            width: 80px;
+            height: 3px;
+            background: var(--gradient-primary);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        /* ==================== MENU SECTION ==================== */
+        .menu {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--ivory-silk) 0%, var(--pearl-beige) 100%);
+            position: relative;
+        }
+
+        .menu-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .menu-tab {
+            padding: 12px 30px;
+            border-radius: var(--radius-pill);
+            background: var(--cream-light);
+            color: var(--warm-mocha);
+            font-weight: 500;
+            transition: var(--transition-fabric);
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .menu-tab:hover {
+            transform: scale(1.05);
+            background: var(--gradient-hover);
+            color: #fff;
+            box-shadow: 0 8px 24px rgba(255, 111, 145, 0.25);
+        }
+
+        .menu-tab.active {
+            background: var(--gradient-primary);
+            color: #fff;
+            box-shadow: 0 8px 28px rgba(255, 111, 145, 0.4);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-item {
+            background: #fff;
+            border-radius: var(--radius-large);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-fabric);
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(255, 111, 145, 0.25);
+            border-color: var(--velvet-blush);
+        }
+
+        .menu-item-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .menu-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-fabric);
+        }
+
+        .menu-item:hover .menu-item-image img {
+            transform: scale(1.1);
+        }
+
+        .menu-item-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(255, 111, 145, 0.9) 0%, transparent 60%);
+            opacity: 0;
+            transition: var(--transition-fabric);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 20px;
+        }
+
+        .menu-item:hover .menu-item-overlay {
+            opacity: 1;
+        }
+
+        .menu-item-overlay .btn {
+            padding: 10px 25px;
+            font-size: 0.9rem;
+            background: #fff;
+            color: var(--velvet-blush);
+            border-radius: var(--radius-pill);
+        }
+
+        .menu-item-overlay .btn:hover {
+            background: var(--gradient-primary);
+            color: #fff;
+        }
+
+        .menu-item-content {
+            padding: 25px;
+        }
+
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+
+        .menu-item-title {
+            font-size: 1.3rem;
+            color: var(--soft-charcoal);
+        }
+
+        .menu-item-price {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #fff;
+            background: var(--gradient-primary);
+            padding: 6px 16px;
+            border-radius: var(--radius-pill);
+            box-shadow: 0 4px 12px rgba(255, 111, 145, 0.3);
+            transition: var(--transition-fabric);
+        }
+
+        .menu-item:hover .menu-item-price {
+            box-shadow: 0 6px 18px rgba(255, 111, 145, 0.5);
+        }
+
+        .menu-item-description {
+            color: var(--warm-mocha);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .menu-item-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .menu-tag {
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            background: rgba(200, 138, 122, 0.15);
+            color: var(--soft-rose-clay);
+            border-radius: var(--radius-small);
+        }
+
+        /* Menu Modal */
+        .menu-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(94, 35, 44, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-velvet);
+            padding: 20px;
+        }
+
+        .menu-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .menu-modal-content {
+            background: #fff;
+            border-radius: var(--radius-large);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            transform: scale(0.9);
+            transition: var(--transition-fabric);
+            border: 1px solid rgba(255, 111, 145, 0.15);
+        }
+
+        .menu-modal.active .menu-modal-content {
+            transform: scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 40px;
+            height: 40px;
+            background: var(--ivory-silk);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--soft-charcoal);
+            transition: var(--transition-velvet);
+            z-index: 10;
+        }
+
+        .modal-close:hover {
+            background: var(--velvet-wine);
+            color: var(--ivory-silk);
+        }
+
+        .modal-image {
+            height: 300px;
+            position: relative;
+        }
+
+        .modal-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .modal-title {
+            font-size: 1.8rem;
+            color: var(--soft-charcoal);
+            margin-bottom: 10px;
+        }
+
+        .modal-price {
+            font-size: 1.5rem;
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: var(--gradient-primary);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: var(--radius-pill);
+        }
+
+        .modal-description {
+            color: var(--warm-mocha);
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .modal-quantity {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .quantity-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-full);
+            background: var(--pearl-beige);
+            color: var(--soft-charcoal);
+            font-size: 1.2rem;
+            transition: var(--transition-fabric);
+        }
+
+        .quantity-btn:hover {
+            background: var(--gradient-primary);
+            color: #fff;
+        }
+
+        .quantity-value {
+            font-size: 1.3rem;
+            font-weight: 600;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .modal-add-btn {
+            width: 100%;
+            padding: 16px;
+            background: var(--gradient-primary);
+            color: #fff;
+            border-radius: var(--radius-pill);
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: var(--transition-velvet);
+        }
+
+        .modal-add-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* ==================== CHEF SECTION ==================== */
+        .chef {
+            padding: 100px 0;
+            background: var(--pearl-beige);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chef-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .chef-image {
+            position: relative;
+        }
+
+        .chef-image-main {
+            border-radius: var(--radius-large);
+            overflow: hidden;
+            box-shadow: var(--shadow-velvet);
+            transition: var(--transition-velvet);
+        }
+
+        .chef-image-main:hover {
+            transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+        }
+
+        .chef-image-main img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .chef-image-accent {
+            position: absolute;
+            bottom: -30px;
+            right: -30px;
+            width: 200px;
+            height: 200px;
+            background: var(--gradient-cta);
+            border-radius: var(--radius-large);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: var(--velvet-deep);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .chef-image-accent span:first-child {
+            font-size: 3rem;
+            font-weight: 700;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .chef-image-accent span:last-child {
+            font-size: 0.9rem;
+        }
+
+        .chef-content {
+            padding-right: 40px;
+        }
+
+        .chef-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--soft-rose-clay);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .chef-title {
+            font-size: 2.8rem;
+            color: var(--velvet-wine);
+            margin-bottom: 25px;
+        }
+
+        .chef-description {
+            color: var(--warm-mocha);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .chef-signature {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3rem;
+            color: var(--velvet-wine);
+            opacity: 0;
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+        }
+
+        .chef-signature.animate {
+            opacity: 1;
+            animation: drawSignature 2s ease forwards;
+        }
+
+        @keyframes drawSignature {
+            to { stroke-dashoffset: 0; }
+        }
+
+        .chef-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .chef-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .chef-feature i {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 111, 145, 0.12);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--velvet-blush);
+        }
+
+        .chef-feature span {
+            font-weight: 500;
+            color: var(--warm-mocha);
+        }
+
+        /* ==================== RESERVATION SECTION ==================== */
+        .reservation {
+            padding: 100px 0;
+            background: var(--gradient-velvet);
+            position: relative;
+        }
+
+        .reservation::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L30 60M0 30L60 30' stroke='rgba(255,255,255,0.03)' stroke-width='1'/%3E%3C/svg%3E");
+        }
+
+        .reservation .section-subtitle,
+        .reservation .section-title {
+            color: var(--ivory-silk);
+        }
+
+        .reservation .section-subtitle {
+            color: var(--peach-coral);
+        }
+
+        .reservation-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .reservation-info {
+            color: var(--ivory-silk);
+        }
+
+        .reservation-info h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .reservation-info p {
+            opacity: 0.9;
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .reservation-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .reservation-detail {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .reservation-detail i {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--peach-coral);
+        }
+
+        .reservation-detail-text span {
+            display: block;
+        }
+
+        .reservation-detail-text span:first-child {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        .reservation-detail-text span:last-child {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .reservation-form-container {
+            background: var(--ivory-silk);
+            border-radius: var(--radius-large);
+            padding: 50px;
+            box-shadow: var(--shadow-velvet);
+        }
+
+        .reservation-form h4 {
+            font-size: 1.5rem;
+            color: var(--velvet-wine);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--warm-mocha);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid rgba(255, 111, 145, 0.1);
+            border-radius: var(--radius-medium);
+            font-size: 1rem;
+            transition: var(--transition-fabric);
+            background: var(--cream-light);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--velvet-blush);
+            box-shadow: 0 0 0 4px rgba(255, 111, 145, 0.15);
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            background: var(--gradient-primary);
+            color: #fff;
+            border-radius: var(--radius-pill);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: var(--transition-fabric);
+        }
+
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 111, 145, 0.4);
+        }
+
+        /* Steps Indicator */
+        .reservation-steps {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0.5;
+            transition: var(--transition-fast);
+        }
+
+        .step.active {
+            opacity: 1;
+        }
+
+        .step-number {
+            width: 35px;
+            height: 35px;
+            border-radius: var(--radius-full);
+            background: var(--pearl-beige);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: var(--soft-charcoal);
+        }
+
+        .step.active .step-number {
+            background: var(--gradient-cta);
+            color: var(--velvet-deep);
+        }
+
+        .step-text {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* ==================== CART ==================== */
+        .cart-icon {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5rem;
+            box-shadow: 0 8px 30px rgba(255, 111, 145, 0.4);
+            z-index: 900;
+            transition: var(--transition-fabric);
+            cursor: pointer;
+        }
+
+        .cart-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(255, 111, 145, 0.5);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            width: 24px;
+            height: 24px;
+            background: var(--peach-coral);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .cart-icon.bounce {
+            animation: cartBounce 0.5s ease;
+        }
+
+        @keyframes cartBounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        /* Cart Drawer */
+        .cart-drawer {
+            position: fixed;
+            top: 0;
+            right: -450px;
+            width: 450px;
+            max-width: 100%;
+            height: 100vh;
+            background: var(--ivory-silk);
+            box-shadow: var(--shadow-velvet);
+            z-index: 2000;
+            transition: var(--transition-velvet);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-drawer.active {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 25px;
+            border-bottom: 1px solid rgba(255, 111, 145, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-header h3 {
+            font-size: 1.5rem;
+            color: var(--soft-charcoal);
+        }
+
+        .cart-close {
+            width: 40px;
+            height: 40px;
+            background: var(--pearl-beige);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--warm-mocha);
+            transition: var(--transition-velvet);
+        }
+
+        .cart-close:hover {
+            background: var(--velvet-wine);
+            color: var(--ivory-silk);
+        }
+
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            background: var(--pearl-beige);
+            border-radius: var(--radius-medium);
+            margin-bottom: 15px;
+        }
+
+        .cart-item-image {
+            width: 70px;
+            height: 70px;
+            border-radius: var(--radius-small);
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: 600;
+            color: var(--soft-charcoal);
+            margin-bottom: 5px;
+        }
+
+        .cart-item-price {
+            color: var(--velvet-blush);
+            font-weight: 600;
+        }
+
+        .cart-item-quantity {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .cart-item-quantity button {
+            width: 28px;
+            height: 28px;
+            border-radius: var(--radius-full);
+            background: var(--cream-light);
+            font-size: 0.9rem;
+            transition: var(--transition-fabric);
+        }
+
+        .cart-item-quantity button:hover {
+            background: var(--gradient-primary);
+            color: #fff;
+        }
+
+        .cart-item-remove {
+            color: var(--soft-rose-clay);
+            cursor: pointer;
+            transition: var(--transition-velvet);
+            align-self: flex-start;
+        }
+
+        .cart-item-remove:hover {
+            color: var(--velvet-wine);
+        }
+
+        .cart-empty {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--warm-mocha);
+        }
+
+        .cart-empty i {
+            font-size: 4rem;
+            color: var(--pearl-beige);
+            margin-bottom: 20px;
+        }
+
+        .cart-footer {
+            padding: 25px;
+            border-top: 1px solid rgba(255, 111, 145, 0.1);
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .cart-total span:first-child {
+            font-size: 1.1rem;
+            color: var(--warm-mocha);
+        }
+
+        .cart-total span:last-child {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--velvet-blush);
+        }
+
+        .cart-checkout {
+            width: 100%;
+            padding: 16px;
+            background: var(--gradient-cta);
+            color: var(--velvet-deep);
+            border-radius: var(--radius-medium);
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: var(--transition-velvet);
+        }
+
+        .cart-checkout:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-glow);
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        .testimonials {
+            padding: 100px 0;
+            background: var(--ivory-silk);
+            overflow: hidden;
+        }
+
+        .testimonials-slider {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .testimonial-card {
+            min-width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .testimonial-rating {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 25px;
+        }
+
+        .testimonial-rating i {
+            font-size: 1.3rem;
+            color: var(--velvet-blush);
+        }
+
+        .testimonial-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--warm-mocha);
+            line-height: 1.8;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .testimonial-text::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 5rem;
+            font-family: 'Cormorant Garamond', serif;
+            color: rgba(255, 111, 145, 0.2);
+            line-height: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: var(--radius-full);
+            overflow: hidden;
+            border: 3px solid var(--velvet-blush);
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .testimonial-info h5 {
+            font-size: 1.1rem;
+            color: var(--velvet-wine);
+        }
+
+        .testimonial-info span {
+            font-size: 0.9rem;
+            color: var(--warm-mocha);
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .testimonial-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: var(--radius-full);
+            background: var(--pearl-beige);
+            cursor: pointer;
+            transition: var(--transition-fabric);
+        }
+
+        .testimonial-dot.active {
+            background: var(--velvet-blush);
+            width: 30px;
+        }
+
+        /* ==================== GALLERY ==================== */
+        .gallery {
+            padding: 100px 0;
+            background: var(--pearl-beige);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 250px);
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-medium);
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(255, 111, 145, 0.85) 0%, transparent 60%);
+            opacity: 0;
+            transition: var(--transition-fabric);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 30px;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            font-size: 2rem;
+            color: #fff;
+        }
+
+        /* ==================== LOCATION ==================== */
+        .location {
+            padding: 100px 0;
+            background: var(--ivory-silk);
+        }
+
+        .location-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .location-map {
+            border-radius: var(--radius-large);
+            overflow: hidden;
+            height: 450px;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .location-info h3 {
+            font-size: 2rem;
+            color: var(--velvet-wine);
+            margin-bottom: 25px;
+        }
+
+        .location-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .location-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 25px;
+            background: var(--pearl-beige);
+            border-radius: var(--radius-medium);
+            transition: var(--transition-velvet);
+        }
+
+        .location-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 12px 30px rgba(255, 111, 145, 0.2);
+        }
+
+        .location-card:hover .location-card-icon {
+            animation: iconBounce 0.5s ease;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .location-card-icon {
+            width: 55px;
+            height: 55px;
+            background: rgba(255, 111, 145, 0.1);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--velvet-blush);
+            flex-shrink: 0;
+        }
+
+        .location-card-content h4 {
+            font-size: 1.1rem;
+            color: var(--soft-charcoal);
+            margin-bottom: 8px;
+        }
+
+        .location-card-content p {
+            color: var(--warm-mocha);
+            font-size: 0.95rem;
+        }
+
+        /* ==================== NEWSLETTER ==================== */
+        .newsletter {
+            padding: 80px 0;
+            background: var(--pearl-beige);
+        }
+
+        .newsletter-container {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .newsletter h3 {
+            font-size: 2rem;
+            color: var(--velvet-wine);
+            margin-bottom: 15px;
+        }
+
+        .newsletter p {
+            color: var(--warm-mocha);
+            margin-bottom: 30px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            min-width: 280px;
+            padding: 18px 25px;
+            border: 2px solid transparent;
+            border-radius: var(--radius-pill);
+            font-size: 1rem;
+            background: #fff;
+            transition: var(--transition-fabric);
+        }
+
+        .newsletter-input:focus {
+            border-color: var(--velvet-blush);
+            box-shadow: 0 0 0 4px rgba(255, 111, 145, 0.15);
+        }
+
+        .newsletter-btn {
+            padding: 18px 40px;
+            background: var(--gradient-primary);
+            color: #fff;
+            border-radius: var(--radius-pill);
+            font-size: 1rem;
+            font-weight: 600;
+            transition: var(--transition-fabric);
+        }
+
+        .newsletter-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 111, 145, 0.4);
+        }
+
+        /* ==================== FOOTER ==================== */
+        .footer {
+            background: var(--gradient-footer);
+            color: var(--ivory-silk);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--pearl-beige);
+            border-radius: 0 0 50% 50%;
+        }
+
+        .footer-main {
+            padding: 120px 0 60px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        .footer-brand {
+            max-width: 350px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .footer-logo .velvet-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            font-style: italic;
+            color: var(--ivory-silk);
+        }
+
+        .footer-logo .table-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--peach-coral);
+        }
+
+        .footer-brand p {
+            opacity: 0.85;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+        }
+
+        .footer-social a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            transition: var(--transition-fabric);
+        }
+
+        .footer-social a:hover {
+            background: var(--velvet-blush);
+            color: #fff;
+            transform: translateY(-5px);
+        }
+
+        .footer-column h4 {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            position: relative;
+            color: var(--ivory-silk);
+        }
+
+        .footer-column h4::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--velvet-blush);
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            opacity: 0.85;
+            transition: var(--transition-velvet);
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+            padding-left: 5px;
+            color: var(--peach-coral);
+        }
+
+        .footer-hours li {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            opacity: 0.8;
+        }
+
+        .footer-bottom {
+            padding: 25px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .footer-bottom p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .footer-bottom-links a {
+            opacity: 0.7;
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .footer-bottom-links a:hover {
+            opacity: 1;
+            color: var(--peach-coral);
+        }
+
+        /* ==================== TOAST NOTIFICATION ==================== */
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: var(--gradient-primary);
+            color: #fff;
+            padding: 15px 25px;
+            border-radius: var(--radius-pill);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 8px 30px rgba(255, 111, 145, 0.4);
+            transform: translateX(150%);
+            transition: var(--transition-fabric);
+            z-index: 3000;
+        }
+
+        .toast.show {
+            transform: translateX(0);
+        }
+
+        .toast i {
+            font-size: 1.2rem;
+        }
+
+        /* ==================== SCROLL TO TOP ==================== */
+        .scroll-top {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--velvet-blush);
+            color: #fff;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-fabric);
+            z-index: 800;
+            cursor: pointer;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--peach-coral);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 111, 145, 0.4);
+        }
+
+        /* ==================== SKELETON LOADING ==================== */
+        .skeleton {
+            background: linear-gradient(90deg, var(--pearl-beige) 25%, var(--ivory-silk) 50%, var(--pearl-beige) 75%);
+            background-size: 200% 100%;
+            animation: skeleton-loading 1.5s infinite;
+        }
+
+        @keyframes skeleton-loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 1200px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .chef-container,
+            .reservation-container,
+            .location-container {
+                grid-template-columns: 1fr;
+            }
+
+            .chef-content {
+                padding-right: 0;
+                order: 2;
+            }
+
+            .chef-image {
+                order: 1;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(3, 200px);
+            }
+
+            .gallery-item:nth-child(1) {
+                grid-column: span 2;
+                grid-row: span 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                padding: 35px 25px;
+                margin: 20px;
+                max-width: calc(100% - 40px);
+                border-radius: 20px;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+                margin-bottom: 25px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .btn {
+                padding: 12px 28px;
+                font-size: 0.95rem;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reservation-form-container {
+                padding: 30px 20px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .reservation-steps {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-column h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-social {
+                justify-content: center;
+            }
+
+            .cart-drawer {
+                width: 100%;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+            }
+
+            .gallery-item:nth-child(1) {
+                grid-column: span 1;
+            }
+
+            .gallery-item {
+                height: 250px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-subtitle {
+                font-size: 1.4rem;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .btn {
+                padding: 14px 28px;
+                font-size: 0.9rem;
+            }
+
+            .chef-image-accent {
+                width: 150px;
+                height: 150px;
+                bottom: -15px;
+                right: -15px;
+            }
+
+            .chef-image-accent span:first-child {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">
+            <span class="velvet-text">Velvet</span>
+            <span class="table-text">Table</span>
+        </div>
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Floating Decorative Elements -->
+    <div class="floating-elements">
+        <div class="spice-dot"></div>
+        <div class="spice-dot"></div>
+        <div class="spice-dot"></div>
+        <div class="spice-dot"></div>
+        <div class="spice-dot"></div>
+        <div class="spice-dot"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <span class="velvet-text">Velvet</span>
+                <span class="table-text">Table</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#reservation" class="nav-cta">Reserve Table</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#about" class="nav-link">Our Story</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#reservation" class="nav-link">Reserve Table</a></li>
+        </ul>
+    </div>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920" alt="Fine dining">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920" alt="Gourmet dish">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1920" alt="Restaurant interior">
+            </div>
+        </div>
+        
+        <!-- Floating Spice Dots -->
+        <div class="hero-dots">
+            <div class="dot dot-1"></div>
+            <div class="dot dot-2"></div>
+            <div class="dot dot-3"></div>
+            <div class="dot dot-4"></div>
+            <div class="dot dot-5"></div>
+            <div class="dot dot-6"></div>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-subtitle">Fine Dining Experience</p>
+            <h1 class="hero-title">
+                <span class="velvet-word">Velvet</span>
+                <span class="table-word">Table</span>
+            </h1>
+            <p class="hero-description">Indulge in an exquisite culinary journey where every dish is crafted with passion, every moment wrapped in warmth, and every flavor tells a story of timeless elegance.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">
+                    <i class="fas fa-utensils"></i>
+                    Explore Menu
+                </a>
+                <a href="#reservation" class="btn btn-secondary">
+                    <i class="fas fa-calendar-alt"></i>
+                    Book a Table
+                </a>
+            </div>
+        </div>
+        <a href="#features" class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+        <div class="curve-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.11,140.83,94.17,208.18,70.28Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">Award Winning</h3>
+                    <p class="feature-text">Michelin-starred excellence with over 15 culinary awards for exceptional cuisine and service.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-title">Farm Fresh</h3>
+                    <p class="feature-text">Locally sourced organic ingredients from partner farms, delivered fresh daily to our kitchen.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-wine-glass-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Fine Wines</h3>
+                    <p class="feature-text">Curated wine selection from prestigious vineyards worldwide, expertly paired with each dish.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 class="feature-title">Private Dining</h3>
+                    <p class="feature-text">Exclusive private rooms for intimate celebrations and corporate events with personalized service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Our Cuisine</p>
+                <h2 class="section-title">Exquisite Menu</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="menu-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="menu-tab active" data-category="starters">Starters</button>
+                <button class="menu-tab" data-category="mains">Main Course</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+                <button class="menu-tab" data-category="drinks">Beverages</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Section -->
+    <section class="chef" id="about">
+        <div class="container">
+            <div class="chef-container">
+                <div class="chef-image" data-aos="fade-right">
+                    <div class="chef-image-main">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600" alt="Chef portrait">
+                    </div>
+                    <div class="chef-image-accent">
+                        <span>25+</span>
+                        <span>Years Experience</span>
+                    </div>
+                </div>
+                <div class="chef-content" data-aos="fade-left">
+                    <p class="chef-subtitle">Our Story</p>
+                    <h2 class="chef-title">Meet Chef Antoine Dubois</h2>
+                    <p class="chef-description">
+                        With a passion ignited in the kitchens of Lyon and refined in the finest establishments of Paris, Chef Antoine brings over two decades of culinary mastery to The Velvet Table. His philosophy is simple: respect the ingredients, honor the traditions, and always strive for perfection.
+                    </p>
+                    <p class="chef-description">
+                        Every dish is a canvas where classical French techniques meet modern innovation, creating experiences that linger long after the last bite. Our team shares this vision, making every visit an unforgettable journey through taste.
+                    </p>
+                    <div class="chef-signature" id="chefSignature">Antoine Dubois</div>
+                    <div class="chef-features">
+                        <div class="chef-feature">
+                            <i class="fas fa-star"></i>
+                            <span>Michelin Starred</span>
+                        </div>
+                        <div class="chef-feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Passion Driven</span>
+                        </div>
+                        <div class="chef-feature">
+                            <i class="fas fa-seedling"></i>
+                            <span>Sustainable</span>
+                        </div>
+                        <div class="chef-feature">
+                            <i class="fas fa-handshake"></i>
+                            <span>Local Partners</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Book Your Experience</p>
+                <h2 class="section-title">Reserve a Table</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="reservation-container">
+                <div class="reservation-info" data-aos="fade-right">
+                    <h3>An Unforgettable Evening Awaits</h3>
+                    <p>Join us for an extraordinary dining experience. Whether it's an intimate dinner for two or a celebration with friends, we promise to make your evening truly special.</p>
+                    <div class="reservation-details">
+                        <div class="reservation-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="reservation-detail-text">
+                                <span>Location</span>
+                                <span>123 Gourmet Avenue, Paris</span>
+                            </div>
+                        </div>
+                        <div class="reservation-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div class="reservation-detail-text">
+                                <span>Reservations</span>
+                                <span>+33 1 23 45 67 89</span>
+                            </div>
+                        </div>
+                        <div class="reservation-detail">
+                            <i class="fas fa-clock"></i>
+                            <div class="reservation-detail-text">
+                                <span>Hours</span>
+                                <span>Tue - Sun: 6:00 PM - 11:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form-container" data-aos="fade-left">
+                    <div class="reservation-steps">
+                        <div class="step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <div class="step-text">Details</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-number">2</div>
+                            <div class="step-text">Date & Time</div>
+                        </div>
+                        <div class="step" data-step="3">
+                            <div class="step-number">3</div>
+                            <div class="step-text">Confirm</div>
+                        </div>
+                    </div>
+
+                    <form class="reservation-form" id="reservationForm">
+                        <h4>Make a Reservation</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+33 1 23 45 67 89">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6+ Guests</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Select time</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="special">Special Requests</label>
+                            <textarea id="special" name="special" placeholder="Any dietary requirements, allergies, or special occasions?"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <i class="fas fa-check-circle"></i>
+                            Confirm Reservation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Guest Reviews</p>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">An absolutely magical evening! The tasting menu was a journey through flavors I never knew existed. Every course was a masterpiece, and the service was impeccable.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Sophie Laurent">
+                            </div>
+                            <div class="testimonial-info">
+                                <h5>Sophie Laurent</h5>
+                                <span>Food Critic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">We celebrated our anniversary here and it exceeded all expectations. The ambiance, the cuisine, the attention to detail - everything was perfect. We'll definitely be back!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Marc Beaumont">
+                            </div>
+                            <div class="testimonial-info">
+                                <h5>Marc Beaumont</h5>
+                                <span>Business Executive</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">The wine pairing was exceptional! The sommelier's expertise elevated each dish to new heights. This is fine dining at its absolute best. A true Parisian gem!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Elena Rossi">
+                            </div>
+                            <div class="testimonial-info">
+                                <h5>Elena Rossi</h5>
+                                <span>Wine Enthusiast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav" id="testimonialNav">
+                    <div class="testimonial-dot active" data-index="0"></div>
+                    <div class="testimonial-dot" data-index="1"></div>
+                    <div class="testimonial-dot" data-index="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Visual Feast</p>
+                <h2 class="section-title">Our Gallery</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" alt="Restaurant interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600" alt="Gourmet dish" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Steak dish" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600" alt="Dessert" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600" alt="Wine selection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Find Us</p>
+                <h2 class="section-title">Visit Our Restaurant</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="location-container">
+                <div class="location-map" data-aos="fade-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9914406849614!2d2.2922926!3d48.8583736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sEiffel%20Tower!5e0!3m2!1sen!2sfr!4v1649235454716!5m2!1sen!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="location-info" data-aos="fade-left">
+                    <h3>Get in Touch</h3>
+                    <div class="location-cards">
+                        <div class="location-card">
+                            <div class="location-card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="location-card-content">
+                                <h4>Address</h4>
+                                <p>123 Gourmet Avenue<br>75007 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="location-card">
+                            <div class="location-card-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="location-card-content">
+                                <h4>Phone</h4>
+                                <p>Reservations: +33 1 23 45 67 89<br>General: +33 1 23 45 67 80</p>
+                            </div>
+                        </div>
+                        <div class="location-card">
+                            <div class="location-card-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="location-card-content">
+                                <h4>Email</h4>
+                                <p>reservations@lamaisondoree.com<br>info@lamaisondoree.com</p>
+                            </div>
+                        </div>
+                        <div class="location-card">
+                            <div class="location-card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="location-card-content">
+                                <h4>Opening Hours</h4>
+                                <p>Tuesday - Sunday: 6:00 PM - 11:00 PM<br>Monday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-container" data-aos="fade-up">
+                <h3>Join Our Culinary Journey</h3>
+                <p>Subscribe to receive exclusive offers, seasonal menus, and invitations to special events.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="velvet-text">Velvet</span>
+                            <span class="table-text">Table</span>
+                        </a>
+                        <p>Experience the art of French gastronomy in an elegant setting where passion meets perfection. Every dish tells a story, every visit creates a memory.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Our Menu</a></li>
+                            <li><a href="#about">Our Story</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#reservation">Reservations</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Private Dining</a></li>
+                            <li><a href="#">Corporate Events</a></li>
+                            <li><a href="#">Wine Tastings</a></li>
+                            <li><a href="#">Cooking Classes</a></li>
+                            <li><a href="#">Gift Cards</a></li>
+                            <li><a href="#">Catering</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Opening Hours</h4>
+                        <ul class="footer-hours">
+                            <li><span>Monday</span><span>Closed</span></li>
+                            <li><span>Tuesday</span><span>6PM - 11PM</span></li>
+                            <li><span>Wednesday</span><span>6PM - 11PM</span></li>
+                            <li><span>Thursday</span><span>6PM - 11PM</span></li>
+                            <li><span>Friday</span><span>6PM - 12AM</span></li>
+                            <li><span>Saturday</span><span>5PM - 12AM</span></li>
+                            <li><span>Sunday</span><span>5PM - 10PM</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Velvet Table. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Icon -->
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cartBadge">0</span>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="cart-checkout" id="checkoutBtn">
+                <i class="fas fa-credit-card"></i>
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Menu Modal -->
+    <div class="menu-modal" id="menuModal">
+        <div class="menu-modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="Menu item">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <p class="modal-price" id="modalPrice"></p>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-quantity">
+                    <button class="quantity-btn" id="quantityMinus"><i class="fas fa-minus"></i></button>
+                    <span class="quantity-value" id="quantityValue">1</span>
+                    <button class="quantity-btn" id="quantityPlus"><i class="fas fa-plus"></i></button>
+                </div>
+                <button class="modal-add-btn" id="addToCartBtn">
+                    <i class="fas fa-plus"></i>
+                    Add to Order
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // ==================== MENU DATA ====================
+        const menuData = {
+            starters: [
+                {
+                    id: 1,
+                    name: "French Onion Soup",
+                    description: "Caramelized onions in rich beef broth, topped with gruyère crouton",
+                    price: 18,
+                    image: "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600",
+                    tags: ["Signature", "Vegetarian Option"]
+                },
+                {
+                    id: 2,
+                    name: "Foie Gras Terrine",
+                    description: "House-made duck liver terrine with fig compote and brioche toast",
+                    price: 32,
+                    image: "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=600",
+                    tags: ["Premium", "Chef's Choice"]
+                },
+                {
+                    id: 3,
+                    name: "Escargots de Bourgogne",
+                    description: "Six Burgundy snails in garlic-herb butter, served with crusty bread",
+                    price: 24,
+                    image: "https://images.unsplash.com/photo-1604909052743-94e838986d24?w=600",
+                    tags: ["Classic"]
+                },
+                {
+                    id: 4,
+                    name: "Tuna Tartare",
+                    description: "Fresh yellowfin tuna with avocado, sesame, and citrus ponzu",
+                    price: 26,
+                    image: "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=600",
+                    tags: ["Gluten-Free", "Fresh"]
+                }
+            ],
+            mains: [
+                {
+                    id: 5,
+                    name: "Filet Mignon",
+                    description: "8oz prime beef tenderloin with truffle butter and béarnaise sauce",
+                    price: 58,
+                    image: "https://images.unsplash.com/photo-1558030006-450675393462?w=600",
+                    tags: ["Premium", "Signature"]
+                },
+                {
+                    id: 6,
+                    name: "Coq au Vin",
+                    description: "Braised chicken in Burgundy wine with pearl onions and mushrooms",
+                    price: 42,
+                    image: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=600",
+                    tags: ["Classic", "Chef's Choice"]
+                },
+                {
+                    id: 7,
+                    name: "Pan-Seared Duck Breast",
+                    description: "Magret de canard with cherry gastrique and roasted vegetables",
+                    price: 48,
+                    image: "https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=600",
+                    tags: ["Signature"]
+                },
+                {
+                    id: 8,
+                    name: "Grilled Sea Bass",
+                    description: "Mediterranean sea bass with saffron risotto and lemon beurre blanc",
+                    price: 52,
+                    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600",
+                    tags: ["Seafood", "Light"]
+                }
+            ],
+            desserts: [
+                {
+                    id: 9,
+                    name: "Crème Brûlée",
+                    description: "Classic vanilla bean custard with caramelized sugar crust",
+                    price: 14,
+                    image: "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600",
+                    tags: ["Classic", "Gluten-Free"]
+                },
+                {
+                    id: 10,
+                    name: "Chocolate Soufflé",
+                    description: "Warm dark chocolate soufflé with vanilla crème anglaise",
+                    price: 18,
+                    image: "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?w=600",
+                    tags: ["Signature", "20 min prep"]
+                },
+                {
+                    id: 11,
+                    name: "Tarte Tatin",
+                    description: "Caramelized apple tart with vanilla ice cream and calvados",
+                    price: 16,
+                    image: "https://images.unsplash.com/photo-1562440499-64c9a111f713?w=600",
+                    tags: ["Classic"]
+                },
+                {
+                    id: 12,
+                    name: "Cheese Selection",
+                    description: "Artisan French cheese trio with honeycomb and walnut bread",
+                    price: 22,
+                    image: "https://images.unsplash.com/photo-1452195100486-9cc805987862?w=600",
+                    tags: ["Premium"]
+                }
+            ],
+            drinks: [
+                {
+                    id: 13,
+                    name: "Signature Cocktail",
+                    description: "The Velvet Table special blend with champagne, elderflower & citrus",
+                    price: 18,
+                    image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600",
+                    tags: ["Signature", "Alcoholic"]
+                },
+                {
+                    id: 14,
+                    name: "French Wine Selection",
+                    description: "Curated glass of wine from our sommelier's recommendation",
+                    price: 16,
+                    image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600",
+                    tags: ["Premium", "Alcoholic"]
+                },
+                {
+                    id: 15,
+                    name: "Artisan Coffee",
+                    description: "French press coffee with house-made petit fours",
+                    price: 8,
+                    image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600",
+                    tags: ["After Dinner"]
+                },
+                {
+                    id: 16,
+                    name: "Herbal Infusion",
+                    description: "Selection of premium loose-leaf teas with honey",
+                    price: 7,
+                    image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600",
+                    tags: ["Caffeine-Free"]
+                }
+            ]
+        };
+
+        // ==================== GLOBAL VARIABLES ====================
+        let cart = [];
+        let currentCategory = 'starters';
+        let currentMenuItem = null;
+        let quantity = 1;
+        let testimonialIndex = 0;
+        let testimonialInterval;
+
+        // ==================== DOM ELEMENTS ====================
+        const loadingScreen = document.getElementById('loadingScreen');
+        const navbar = document.getElementById('navbar');
+        const navToggle = document.getElementById('navToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const menuGrid = document.getElementById('menuGrid');
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        const menuModal = document.getElementById('menuModal');
+        const modalClose = document.getElementById('modalClose');
+        const cartIcon = document.getElementById('cartIcon');
+        const cartDrawer = document.getElementById('cartDrawer');
+        const cartClose = document.getElementById('cartClose');
+        const cartItems = document.getElementById('cartItems');
+        const cartBadge = document.getElementById('cartBadge');
+        const cartTotal = document.getElementById('cartTotal');
+        const toast = document.getElementById('toast');
+        const scrollTopBtn = document.getElementById('scrollTop');
+        const testimonialTrack = document.getElementById('testimonialTrack');
+        const testimonialDots = document.querySelectorAll('.testimonial-dot');
+
+        // ==================== INITIALIZATION ====================
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize AOS
+            AOS.init({
+                duration: 800,
+                easing: 'ease-out-cubic',
+                once: true,
+                offset: 100
+            });
+
+            // Hide loading screen
+            setTimeout(() => {
+                loadingScreen.classList.add('hidden');
+            }, 2000);
+
+            // Initialize menu
+            renderMenu(currentCategory);
+
+            // Initialize testimonial slider
+            startTestimonialSlider();
+
+            // Set minimum date for reservation
+            const dateInput = document.getElementById('date');
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+
+            // Hero slider
+            startHeroSlider();
+        });
+
+        // ==================== NAVBAR ====================
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+                scrollTopBtn.classList.add('visible');
+            } else {
+                navbar.classList.remove('scrolled');
+                scrollTopBtn.classList.remove('visible');
+            }
+
+            // Animate chef signature on scroll
+            const chefSignature = document.getElementById('chefSignature');
+            const signatureRect = chefSignature.getBoundingClientRect();
+            if (signatureRect.top < window.innerHeight * 0.8) {
+                chefSignature.classList.add('animate');
+            }
+        });
+
+        // Mobile menu toggle
+        navToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+        });
+
+        mobileOverlay.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ==================== HERO SLIDER ====================
+        function startHeroSlider() {
+            const slides = document.querySelectorAll('.hero-slide');
+            let currentSlide = 0;
+
+            setInterval(() => {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }, 5000);
+        }
+
+        // ==================== MENU ====================
+        function renderMenu(category) {
+            const items = menuData[category];
+            menuGrid.innerHTML = '';
+
+            items.forEach((item, index) => {
+                const menuItem = document.createElement('div');
+                menuItem.className = 'menu-item';
+                menuItem.setAttribute('data-aos', 'fade-up');
+                menuItem.setAttribute('data-aos-delay', (index * 100).toString());
+                menuItem.innerHTML = `
+                    <div class="menu-item-image">
+                        <img src="${item.image}" alt="${item.name}" loading="lazy">
+                        <div class="menu-item-overlay">
+                            <button class="btn btn-primary" onclick="event.stopPropagation(); openMenuModal(${item.id}, '${category}')">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">${item.name}</h3>
+                            <span class="menu-item-price">$${item.price}</span>
+                        </div>
+                        <p class="menu-item-description">${item.description}</p>
+                        <div class="menu-item-tags">
+                            ${item.tags.map(tag => `<span class="menu-tag">${tag}</span>`).join('')}
+                        </div>
+                    </div>
+                `;
+                menuItem.addEventListener('click', () => openMenuModal(item.id, category));
+                menuGrid.appendChild(menuItem);
+            });
+
+            // Refresh AOS
+            AOS.refresh();
+        }
+
+        // Menu tabs
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                menuTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                currentCategory = tab.dataset.category;
+                renderMenu(currentCategory);
+            });
+        });
+
+        // ==================== MENU MODAL ====================
+        function openMenuModal(id, category) {
+            const item = menuData[category].find(i => i.id === id);
+            if (!item) return;
+
+            currentMenuItem = item;
+            quantity = 1;
+
+            document.getElementById('modalImage').src = item.image;
+            document.getElementById('modalTitle').textContent = item.name;
+            document.getElementById('modalPrice').textContent = `$${item.price}`;
+            document.getElementById('modalDescription').textContent = item.description;
+            document.getElementById('quantityValue').textContent = quantity;
+
+            menuModal.classList.add('active');
+        }
+
+        modalClose.addEventListener('click', () => {
+            menuModal.classList.remove('active');
+        });
+
+        menuModal.addEventListener('click', (e) => {
+            if (e.target === menuModal) {
+                menuModal.classList.remove('active');
+            }
+        });
+
+        // Quantity controls
+        document.getElementById('quantityMinus').addEventListener('click', () => {
+            if (quantity > 1) {
+                quantity--;
+                document.getElementById('quantityValue').textContent = quantity;
+            }
+        });
+
+        document.getElementById('quantityPlus').addEventListener('click', () => {
+            if (quantity < 10) {
+                quantity++;
+                document.getElementById('quantityValue').textContent = quantity;
+            }
+        });
+
+        // Add to cart
+        document.getElementById('addToCartBtn').addEventListener('click', () => {
+            if (!currentMenuItem) return;
+
+            const existingItem = cart.find(item => item.id === currentMenuItem.id);
+            if (existingItem) {
+                existingItem.quantity += quantity;
+            } else {
+                cart.push({
+                    ...currentMenuItem,
+                    quantity
+                });
+            }
+
+            updateCart();
+            menuModal.classList.remove('active');
+            showToast('Item added to cart!');
+
+            // Bounce animation
+            cartIcon.classList.add('bounce');
+            setTimeout(() => cartIcon.classList.remove('bounce'), 500);
+        });
+
+        // ==================== CART ====================
+        function updateCart() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartBadge.textContent = totalItems;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="cart-empty">
+                        <i class="fas fa-shopping-bag"></i>
+                        <p>Your cart is empty</p>
+                    </div>
+                `;
+                cartTotal.textContent = '$0.00';
+                return;
+            }
+
+            cartItems.innerHTML = cart.map(item => `
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="${item.image}" alt="${item.name}">
+                    </div>
+                    <div class="cart-item-info">
+                        <h4 class="cart-item-name">${item.name}</h4>
+                        <p class="cart-item-price">$${item.price}</p>
+                        <div class="cart-item-quantity">
+                            <button onclick="updateCartQuantity(${item.id}, -1)">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <span>${item.quantity}</span>
+                            <button onclick="updateCartQuantity(${item.id}, 1)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="cart-item-remove" onclick="removeFromCart(${item.id})">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                </div>
+            `).join('');
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            cartTotal.textContent = `$${total.toFixed(2)}`;
+        }
+
+        function updateCartQuantity(id, change) {
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+
+            item.quantity += change;
+            if (item.quantity <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+
+            updateCart();
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter(i => i.id !== id);
+            updateCart();
+            showToast('Item removed from cart');
+        }
+
+        cartIcon.addEventListener('click', () => {
+            cartDrawer.classList.add('active');
+            mobileOverlay.classList.add('active');
+        });
+
+        cartClose.addEventListener('click', () => {
+            cartDrawer.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+        });
+
+        document.getElementById('checkoutBtn').addEventListener('click', () => {
+            if (cart.length === 0) {
+                showToast('Your cart is empty!');
+                return;
+            }
+            showToast('Redirecting to checkout...');
+            // In a real app, this would navigate to checkout
+        });
+
+        // ==================== TESTIMONIALS ====================
+        function startTestimonialSlider() {
+            testimonialInterval = setInterval(nextTestimonial, 5000);
+        }
+
+        function nextTestimonial() {
+            testimonialIndex = (testimonialIndex + 1) % 3;
+            updateTestimonial();
+        }
+
+        function updateTestimonial() {
+            testimonialTrack.style.transform = `translateX(-${testimonialIndex * 100}%)`;
+            testimonialDots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === testimonialIndex);
+            });
+        }
+
+        testimonialDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                testimonialIndex = index;
+                updateTestimonial();
+                clearInterval(testimonialInterval);
+                startTestimonialSlider();
+            });
+        });
+
+        // Pause on hover
+        document.querySelector('.testimonials-slider').addEventListener('mouseenter', () => {
+            clearInterval(testimonialInterval);
+        });
+
+        document.querySelector('.testimonials-slider').addEventListener('mouseleave', () => {
+            startTestimonialSlider();
+        });
+
+        // ==================== FORMS ====================
+        document.getElementById('reservationForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Create ripple effect on submit button
+            const btn = e.target.querySelector('.form-submit');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+            
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> Reservation Confirmed!';
+                btn.style.background = 'var(--peach-coral)';
+                btn.style.color = '#fff';
+                showToast('Reservation confirmed! Check your email for details.');
+                
+                setTimeout(() => {
+                    e.target.reset();
+                    btn.innerHTML = '<i class="fas fa-check-circle"></i> Confirm Reservation';
+                    btn.style.background = '';
+                }, 3000);
+            }, 2000);
+        });
+
+        document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('.newsletter-btn');
+            const input = e.target.querySelector('.newsletter-input');
+            
+            btn.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+            btn.style.background = 'var(--peach-coral)';
+            btn.style.color = '#fff';
+            showToast('Thank you for subscribing!');
+            
+            setTimeout(() => {
+                input.value = '';
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Subscribe';
+                btn.style.background = '';
+            }, 3000);
+        });
+
+        // ==================== TOAST ====================
+        function showToast(message) {
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            toast.classList.add('show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // ==================== SCROLL TO TOP ====================
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // ==================== ACTIVE NAV LINK ====================
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            const scrollY = window.pageYOffset;
+
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        // ==================== KEYBOARD ACCESSIBILITY ====================
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                menuModal.classList.remove('active');
+                cartDrawer.classList.remove('active');
+                mobileMenu.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+                closeLightbox();
+            }
+        });
+
+        // ==================== LOCAL STORAGE FOR CART PERSISTENCE ====================
+        function saveCartToStorage() {
+            localStorage.setItem('velvetTableCart', JSON.stringify(cart));
+        }
+
+        function loadCartFromStorage() {
+            const savedCart = localStorage.getItem('velvetTableCart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+                updateCart();
+            }
+        }
+
+        // Load cart on page load
+        loadCartFromStorage();
+
+        // ==================== GALLERY LIGHTBOX ====================
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        let lightboxOpen = false;
+
+        function createLightbox() {
+            const lightbox = document.createElement('div');
+            lightbox.id = 'galleryLightbox';
+            lightbox.className = 'gallery-lightbox';
+            lightbox.innerHTML = `
+                <div class="lightbox-content">
+                    <button class="lightbox-close" id="lightboxClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <img src="" alt="Gallery Image" id="lightboxImage">
+                    <button class="lightbox-nav lightbox-next" id="lightboxNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="lightbox-counter" id="lightboxCounter">1 / 6</div>
+                </div>
+            `;
+            document.body.appendChild(lightbox);
+
+            // Add lightbox styles dynamically
+            const style = document.createElement('style');
+            style.textContent = `
+                .gallery-lightbox {
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0, 0, 0, 0.95);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    opacity: 0;
+                    visibility: hidden;
+                    transition: all 0.4s ease-in-out;
+                }
+                .gallery-lightbox.active {
+                    opacity: 1;
+                    visibility: visible;
+                }
+                .lightbox-content {
+                    position: relative;
+                    max-width: 90%;
+                    max-height: 90%;
+                }
+                .lightbox-content img {
+                    max-width: 100%;
+                    max-height: 85vh;
+                    object-fit: contain;
+                    border-radius: 12px;
+                    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+                    transform: scale(0.9);
+                    transition: transform 0.4s ease-in-out;
+                }
+                .gallery-lightbox.active img {
+                    transform: scale(1);
+                }
+                .lightbox-close {
+                    position: absolute;
+                    top: -50px;
+                    right: 0;
+                    width: 45px;
+                    height: 45px;
+                    background: var(--gradient-primary);
+                    border: none;
+                    border-radius: 50%;
+                    color: #fff;
+                    font-size: 1.2rem;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                }
+                .lightbox-close:hover {
+                    transform: rotate(90deg) scale(1.1);
+                }
+                .lightbox-nav {
+                    position: absolute;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 50px;
+                    height: 50px;
+                    background: rgba(255, 111, 145, 0.8);
+                    border: none;
+                    border-radius: 50%;
+                    color: #fff;
+                    font-size: 1.2rem;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                }
+                .lightbox-nav:hover {
+                    background: var(--velvet-blush);
+                    transform: translateY(-50%) scale(1.1);
+                }
+                .lightbox-prev { left: -70px; }
+                .lightbox-next { right: -70px; }
+                .lightbox-counter {
+                    position: absolute;
+                    bottom: -40px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    color: #fff;
+                    font-size: 0.9rem;
+                    opacity: 0.8;
+                }
+                @media (max-width: 768px) {
+                    .lightbox-prev { left: 10px; }
+                    .lightbox-next { right: 10px; }
+                    .lightbox-close { top: 10px; right: 10px; }
+                }
+            `;
+            document.head.appendChild(style);
+
+            return lightbox;
+        }
+
+        const lightbox = createLightbox();
+        let currentGalleryIndex = 0;
+        const galleryImages = [
+            'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200',
+            'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200',
+            'https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200',
+            'https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1200',
+            'https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1200',
+            'https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1200'
+        ];
+
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                currentGalleryIndex = index;
+                openLightbox(index);
+            });
+        });
+
+        function openLightbox(index) {
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCounter = document.getElementById('lightboxCounter');
+            
+            lightboxImage.src = galleryImages[index] || galleryItems[index].querySelector('img').src;
+            lightboxCounter.textContent = `${index + 1} / ${galleryImages.length}`;
+            lightbox.classList.add('active');
+            lightboxOpen = true;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            lightboxOpen = false;
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+        
+        document.getElementById('lightboxPrev').addEventListener('click', () => {
+            currentGalleryIndex = (currentGalleryIndex - 1 + galleryImages.length) % galleryImages.length;
+            openLightbox(currentGalleryIndex);
+        });
+
+        document.getElementById('lightboxNext').addEventListener('click', () => {
+            currentGalleryIndex = (currentGalleryIndex + 1) % galleryImages.length;
+            openLightbox(currentGalleryIndex);
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        // Keyboard navigation for lightbox
+        document.addEventListener('keydown', (e) => {
+            if (!lightboxOpen) return;
+            if (e.key === 'ArrowLeft') {
+                currentGalleryIndex = (currentGalleryIndex - 1 + galleryImages.length) % galleryImages.length;
+                openLightbox(currentGalleryIndex);
+            } else if (e.key === 'ArrowRight') {
+                currentGalleryIndex = (currentGalleryIndex + 1) % galleryImages.length;
+                openLightbox(currentGalleryIndex);
+            }
+        });
+
+        // ==================== TOUCH/SWIPE SUPPORT FOR TESTIMONIALS ====================
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        const testimonialSlider = document.querySelector('.testimonials-slider');
+        
+        testimonialSlider.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        testimonialSlider.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        }, { passive: true });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const diff = touchStartX - touchEndX;
+
+            if (Math.abs(diff) > swipeThreshold) {
+                if (diff > 0) {
+                    // Swipe left - next
+                    testimonialIndex = (testimonialIndex + 1) % 3;
+                } else {
+                    // Swipe right - prev
+                    testimonialIndex = (testimonialIndex - 1 + 3) % 3;
+                }
+                updateTestimonial();
+                clearInterval(testimonialInterval);
+                startTestimonialSlider();
+            }
+        }
+
+        // ==================== ANIMATED NUMBER COUNTERS ====================
+        const counterElements = document.querySelectorAll('.stat-number');
+        let countersAnimated = false;
+
+        function animateCounters() {
+            if (countersAnimated) return;
+            
+            const statsSection = document.querySelector('.chef-stats');
+            if (!statsSection) return;
+            
+            const rect = statsSection.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.8) {
+                countersAnimated = true;
+                
+                counterElements.forEach(counter => {
+                    const target = parseInt(counter.textContent);
+                    const suffix = counter.textContent.replace(/[0-9]/g, '');
+                    let current = 0;
+                    const increment = target / 60;
+                    const duration = 2000;
+                    const stepTime = duration / 60;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current) + suffix;
+                            setTimeout(updateCounter, stepTime);
+                        } else {
+                            counter.textContent = target + suffix;
+                        }
+                    };
+                    updateCounter();
+                });
+            }
+        }
+
+        window.addEventListener('scroll', animateCounters);
+
+        // ==================== FORM VALIDATION WITH REAL-TIME FEEDBACK ====================
+        const reservationForm = document.getElementById('reservationForm');
+        const formInputs = reservationForm.querySelectorAll('input, select, textarea');
+
+        formInputs.forEach(input => {
+            input.addEventListener('blur', () => validateField(input));
+            input.addEventListener('input', () => {
+                if (input.classList.contains('error')) {
+                    validateField(input);
+                }
+            });
+        });
+
+        function validateField(field) {
+            const value = field.value.trim();
+            let isValid = true;
+            let errorMessage = '';
+
+            // Remove existing error styling
+            field.classList.remove('error', 'success');
+            removeErrorMessage(field);
+
+            if (field.required && !value) {
+                isValid = false;
+                errorMessage = 'This field is required';
+            } else if (field.type === 'email' && value) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(value)) {
+                    isValid = false;
+                    errorMessage = 'Please enter a valid email address';
+                }
+            } else if (field.type === 'tel' && value) {
+                const phoneRegex = /^[\d\s\-\+\(\)]{10,}$/;
+                if (!phoneRegex.test(value)) {
+                    isValid = false;
+                    errorMessage = 'Please enter a valid phone number';
+                }
+            }
+
+            if (!isValid) {
+                field.classList.add('error');
+                showFieldError(field, errorMessage);
+            } else if (value) {
+                field.classList.add('success');
+            }
+
+            return isValid;
+        }
+
+        function showFieldError(field, message) {
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'field-error';
+            errorDiv.textContent = message;
+            errorDiv.style.cssText = `
+                color: #FF6F91;
+                font-size: 0.8rem;
+                margin-top: 5px;
+                animation: fadeIn 0.3s ease;
+            `;
+            field.parentNode.appendChild(errorDiv);
+        }
+
+        function removeErrorMessage(field) {
+            const existingError = field.parentNode.querySelector('.field-error');
+            if (existingError) existingError.remove();
+        }
+
+        // Add validation styles
+        const validationStyles = document.createElement('style');
+        validationStyles.textContent = `
+            .form-group input.error,
+            .form-group select.error,
+            .form-group textarea.error {
+                border-color: #FF6F91 !important;
+                box-shadow: 0 0 0 4px rgba(255, 111, 145, 0.15) !important;
+            }
+            .form-group input.success,
+            .form-group select.success,
+            .form-group textarea.success {
+                border-color: #4CAF50 !important;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(-5px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(validationStyles);
+
+        // ==================== ENHANCED CHECKOUT FLOW ====================
+        document.getElementById('checkoutBtn').removeEventListener('click', () => {});
+        document.getElementById('checkoutBtn').addEventListener('click', () => {
+            if (cart.length === 0) {
+                showToast('Your cart is empty!');
+                return;
+            }
+            showCheckoutModal();
+        });
+
+        function showCheckoutModal() {
+            // Create checkout modal if it doesn't exist
+            let checkoutModal = document.getElementById('checkoutModal');
+            if (!checkoutModal) {
+                checkoutModal = document.createElement('div');
+                checkoutModal.id = 'checkoutModal';
+                checkoutModal.className = 'menu-modal';
+                checkoutModal.innerHTML = `
+                    <div class="menu-modal-content" style="max-width: 500px; padding: 40px;">
+                        <button class="modal-close" id="checkoutModalClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <div class="checkout-content">
+                            <h2 style="color: var(--soft-charcoal); margin-bottom: 20px; text-align: center;">
+                                <i class="fas fa-receipt" style="color: var(--velvet-blush);"></i> Order Summary
+                            </h2>
+                            <div id="checkoutItems" style="max-height: 250px; overflow-y: auto; margin-bottom: 20px;"></div>
+                            <div style="border-top: 2px dashed rgba(255, 111, 145, 0.2); padding-top: 20px; margin-bottom: 20px;">
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                    <span>Subtotal</span>
+                                    <span id="checkoutSubtotal">$0.00</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                    <span>Service (10%)</span>
+                                    <span id="checkoutService">$0.00</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; font-size: 1.3rem; font-weight: 700; color: var(--velvet-blush);">
+                                    <span>Total</span>
+                                    <span id="checkoutTotal">$0.00</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" id="confirmOrderBtn" style="width: 100%; padding: 18px;">
+                                <i class="fas fa-check-circle"></i> Confirm Order
+                            </button>
+                            <p style="text-align: center; font-size: 0.85rem; color: var(--warm-mocha); margin-top: 15px;">
+                                <i class="fas fa-info-circle"></i> Payment will be collected at the restaurant
+                            </p>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(checkoutModal);
+
+                document.getElementById('checkoutModalClose').addEventListener('click', () => {
+                    checkoutModal.classList.remove('active');
+                });
+
+                checkoutModal.addEventListener('click', (e) => {
+                    if (e.target === checkoutModal) {
+                        checkoutModal.classList.remove('active');
+                    }
+                });
+
+                document.getElementById('confirmOrderBtn').addEventListener('click', () => {
+                    const btn = document.getElementById('confirmOrderBtn');
+                    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                    btn.disabled = true;
+
+                    setTimeout(() => {
+                        btn.innerHTML = '<i class="fas fa-check"></i> Order Confirmed!';
+                        btn.style.background = 'var(--peach-coral)';
+                        
+                        showToast('🎉 Order confirmed! See you at the restaurant!');
+                        
+                        setTimeout(() => {
+                            checkoutModal.classList.remove('active');
+                            cart = [];
+                            updateCart();
+                            saveCartToStorage();
+                            cartDrawer.classList.remove('active');
+                            mobileOverlay.classList.remove('active');
+                            
+                            // Reset button
+                            btn.innerHTML = '<i class="fas fa-check-circle"></i> Confirm Order';
+                            btn.style.background = '';
+                            btn.disabled = false;
+                        }, 2000);
+                    }, 1500);
+                });
+            }
+
+            // Populate checkout items
+            const checkoutItems = document.getElementById('checkoutItems');
+            checkoutItems.innerHTML = cart.map(item => `
+                <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255, 111, 145, 0.1);">
+                    <span>${item.name} × ${item.quantity}</span>
+                    <span style="font-weight: 600;">$${(item.price * item.quantity).toFixed(2)}</span>
+                </div>
+            `).join('');
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const service = subtotal * 0.1;
+            const total = subtotal + service;
+
+            document.getElementById('checkoutSubtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('checkoutService').textContent = `$${service.toFixed(2)}`;
+            document.getElementById('checkoutTotal').textContent = `$${total.toFixed(2)}`;
+
+            checkoutModal.classList.add('active');
+        }
+
+        // ==================== PARALLAX SCROLL EFFECTS ====================
+        const parallaxElements = document.querySelectorAll('.hero-slide img');
+        
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            
+            parallaxElements.forEach(el => {
+                const speed = 0.3;
+                el.style.transform = `scale(1.06) translateY(${scrolled * speed}px)`;
+            });
+        }, { passive: true });
+
+        // ==================== RIPPLE EFFECT ON BUTTONS ====================
+        document.querySelectorAll('.btn-primary, .btn-secondary').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    background: rgba(255, 255, 255, 0.4);
+                    border-radius: 50%;
+                    transform: scale(0);
+                    animation: rippleEffect 0.6s ease-out;
+                    pointer-events: none;
+                `;
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Add ripple keyframes
+        const rippleStyle = document.createElement('style');
+        rippleStyle.textContent = `
+            @keyframes rippleEffect {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(rippleStyle);
+
+        // ==================== MENU ITEM HOVER SOUND EFFECT (Optional) ====================
+        // Uncomment below for subtle hover sounds
+        /*
+        const hoverSound = new Audio('data:audio/wav;base64,UklGRnoGAABXQVZFZm10...');
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                hoverSound.currentTime = 0;
+                hoverSound.volume = 0.1;
+                hoverSound.play().catch(() => {});
+            });
+        });
+        */
+
+        // ==================== SMOOTH REVEAL ANIMATIONS ====================
+        const revealElements = document.querySelectorAll('.feature-card, .menu-item, .gallery-item');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            revealObserver.observe(el);
+        });
+
+        // ==================== TYPING ANIMATION FOR HERO ====================
+        function typeWriter(element, text, speed = 50) {
+            let i = 0;
+            element.textContent = '';
+            
+            function type() {
+                if (i < text.length) {
+                    element.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
+        // ==================== SAVE CART ON CHANGES ====================
+        const originalUpdateCart = updateCart;
+        updateCart = function() {
+            originalUpdateCart();
+            saveCartToStorage();
+        };
+
+        // ==================== LAZY LOADING FOR IMAGES ====================
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                            img.removeAttribute('data-src');
+                        }
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            document.querySelectorAll('img[data-src]').forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+
+        // ==================== SERVICE WORKER REGISTRATION (PWA) ====================
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                // Service worker would be registered here for PWA support
+                // navigator.serviceWorker.register('/sw.js');
+            });
+        }
+    </script>
+</body>
+</html>
